@@ -262,7 +262,7 @@ dotnet test tests\ExplorerEverythingSearch.Tests\ExplorerEverythingSearch.Tests.
 
 ## 许可证
 
-MIT —— 见 [LICENSE](LICENSE)。Copyright (c) 2026 DoctorxPriestess。
+当前版本采用 [MITNC-1.0](LICENSE)。已按 MIT 发布的旧版本仍适用原许可证。
 
 ## 致谢
 

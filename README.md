@@ -265,7 +265,7 @@ See [docs/troubleshooting.md](docs/troubleshooting.md) for symptom → cause →
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 DoctorxPriestess.
+The current version is licensed under [MITNC-1.0](LICENSE). Earlier versions released under MIT remain available under their original terms.
 
 ## Acknowledgements
 
